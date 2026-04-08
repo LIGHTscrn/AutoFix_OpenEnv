@@ -1,0 +1,31 @@
+{
+  "results": [
+    {
+      "task_id": "file_internet_complaint",
+      "total_steps": 5,
+      "total_reward": -0.1,
+      "final_score": 0.7,
+      "success": true
+    },
+    {
+      "task_id": "compare_service_prices",
+      "total_steps": 6,
+      "total_reward": 0.0,
+      "final_score": 0.7,
+      "success": true
+    },
+    {
+      "task_id": "cancel_subscription",
+      "total_steps": 5,
+      "total_reward": 0.0,
+      "final_score": 0.7999999999999999,
+      "success": true
+    }
+  ],
+  "summary": {
+    "total_tasks": 3,
+    "successful": 3,
+    "average_score": 0.7333333333333333,
+    "total_time": 0.0007610321044921875
+  }
+}

@@ -1,0 +1,66 @@
+# OpenEnv Metadata
+# This file contains metadata for the AutoFix OpenEnv environment
+
+name: "autofix-openenv"
+version: "0.1.0"
+description: "AutoFix Agent: An AI-powered autonomous agent environment for solving real-world friction tasks"
+
+# Environment interface
+environment_class: "AutoFixEnvironment"
+entry_point: "autofix_env.environment:AutoFixEnvironment"
+
+# Observation space
+observation_space:
+  type: "Observation"
+  schema: "pydantic"
+  description: "Contains page content, available actions, context, and interactive elements"
+
+# Action space
+action_space:
+  type: "Action"
+  schema: "pydantic"
+  description: "Typed action with type, target, text, parameters, and metadata"
+
+# Reward space
+reward_space:
+  type: "Reward"
+  schema: "pydantic"
+  description: "Score (-1.0 to 1.0), feedback, partial progress (0.0 to 1.0), and penalty reason"
+
+# Tasks
+tasks:
+  - id: "file_internet_complaint"
+    name: "File Internet Complaint"
+    difficulty: "easy"
+    description: "File a complaint about slow internet speeds with your ISP"
+    max_steps: 30
+    
+  - id: "compare_service_prices"
+    name: "Compare Service Prices"
+    difficulty: "medium"
+    description: "Compare internet service providers and identify the best value option"
+    max_steps: 50
+    
+  - id: "cancel_subscription"
+    name: "Cancel Subscription"
+    difficulty: "hard"
+    description: "Cancel a streaming service subscription, handling retention offers"
+    max_steps: 50
+
+# Metadata
+author: "AutoFix Team"
+license: "MIT"
+tags:
+  - "openenv"
+  - "agent"
+  - "real-world-tasks"
+  - "complaint-filing"
+  - "price-comparison"
+  - "subscription-management"
+
+# Requirements
+python_version: ">=3.10"
+dependencies:
+  - "pydantic>=2.0.0"
+  - "fastapi>=0.104.0"
+  - "openai>=1.0.0"

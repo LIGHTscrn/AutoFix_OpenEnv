@@ -1,0 +1,2 @@
+## Qwen Added Memories
+- The user has an AI agent continuously working on the AutoFix OpenEnv project at /home/testuser/Desktop/OpenEnv_HK. I should track its progress over time. Current status: only src/autofix_env/models.py is implemented (Pydantic models for Action, Observation, Reward). Still missing: environment class (step/reset/state), openenv.yaml, 3 tasks with graders, reward logic, baseline inference script, Dockerfile, README.md.

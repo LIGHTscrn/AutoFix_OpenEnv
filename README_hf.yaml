@@ -1,0 +1,13 @@
+title: AutoFix OpenEnv
+emoji: 🤖
+colorFrom: purple
+colorTo: blue
+sdk: docker
+pinned: false
+tags:
+  - openenv
+  - agent
+  - automation
+  - real-world-tasks
+  - customer-support
+  - task-automation

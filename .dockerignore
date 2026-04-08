@@ -1,0 +1,48 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.egg-info
+.eggs
+dist
+build
+.venv
+venv
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# Testing
+.pytest_cache
+.coverage
+htmlcov
+
+# Ruff
+.ruff_cache
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation (not needed in container)
+*.md
+!README.md
+
+# Validation scripts (not needed in container)
+validate_openenv.py
+
+# HF Space config (not needed in container)
+README_hf.yaml
+
+# Task requirements (already documented)
+Task_requirement
+
+# AutoFix docs (already in project)
+AutoFix
